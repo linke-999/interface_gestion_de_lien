@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Envoyer un lien</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="carte">
+
+    <h1>Envoyer un lien</h1>
+    <p class="intro">Colle ton lien ci-dessous, il sera traité dès que possible.</p>
+
+    <!-- Formulaire : le champ où l'on colle le lien -->
+    <form id="formulaire">
+      <input
+        type="url"
+        id="champ-lien"
+        placeholder="https://..."
+        required
+      >
+      <button type="submit" id="bouton">Envoyer</button>
+    </form>
+
+    <!-- Message de retour (succès ou erreur) -->
+    <p id="message" class="message"></p>
+
+    <!-- État du serveur : rempli plus tard par le JavaScript -->
+    <section class="etat">
+      <h2>État</h2>
+      <p>Statut : <span id="statut">...</span></p>
+      <p>Liens en attente : <span id="nb-attente">0</span></p>
+    </section>
+
+    <!-- Liste de la file d'attente : remplie plus tard par le JavaScript -->
+    <section class="file">
+      <h2>File d'attente</h2>
+      <ul id="liste-file">
+        <li class="vide">Aucun lien en attente</li>
+      </ul>
+    </section>
+
+    <!-- Console : les 20 dernières lignes, remplies plus tard par le JavaScript -->
+    <section class="console-zone">
+      <h2>Console (20 dernières lignes)</h2>
+      <pre id="console">En attente de messages...</pre>
+    </section>
+
+  </main>
+
+  <!-- Le JavaScript sera ajouté à l'étape suivante -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+/* ---------- Réglages généraux ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  background: #f2f4f8;
+  font-family: system-ui, Arial, sans-serif;
+  color: #222;
+}
+
+/* ---------- La carte blanche au centre ---------- */
+.carte {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.intro {
+  margin: 0 0 20px;
+  color: #666;
+}
+
+/* ---------- Formulaire ---------- */
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 2px solid #4a7dff;
+  border-color: transparent;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #4a7dff;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3566e6;
+}
+
+button:disabled {
+  background: #aab8e0;
+  cursor: not-allowed;
+}
+
+/* ---------- Message de retour ---------- */
+.message {
+  min-height: 1.4em;
+  margin: 12px 0 0;
+}
+
+.message.ok {
+  color: #1a8a3c;
+}
+
+.message.erreur {
+  color: #c62828;
+}
+
+/* ---------- État et file d'attente ---------- */
+.etat,
+.file {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.etat p {
+  margin: 4px 0;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+  word-break: break-all; /* évite qu'un long lien déborde */
+}
+
+.vide {
+  color: #999;
+  list-style: none;
+  margin-left: -20px;
+}
+
+/* ---------- Console (20 dernières lignes) ---------- */
+.console-zone {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+#console {
+  margin: 0;
+  height: 320px;            /* hauteur fixe : environ 20 lignes */
+  overflow-y: auto;         /* barre de défilement si ça dépasse */
+  padding: 12px;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  border-radius: 8px;
+  font-family: Consolas, Menlo, monospace;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  white-space: pre-wrap;    /* retour à la ligne automatique */
+  word-break: break-all;
+}
