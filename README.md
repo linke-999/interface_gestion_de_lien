@@ -19,6 +19,8 @@ une console avec les 20 dernières lignes de sortie du script
 Plusieurs appareils voient la même file, car l'état vit côté serveur
 Prévu pour tourner dans un conteneur Docker (testé sur TrueNAS Scale)
 Aperçu du fonctionnement
+
+
  Navigateur (script.js)                     Serveur Flask (app.py)
 ┌───────────────────────┐   POST /ajouter  ┌──────────────────────────────┐
 │ formulaire            │ ───────────────► │ ajoute le lien à `file`      │
